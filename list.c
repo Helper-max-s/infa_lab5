@@ -4,8 +4,9 @@
 
 
 STATUS init_list(List* list){
+    if(!list)
+        return NULLPOINT;
     list->head = NULL;
-    list->size = 0;
     char element = getchar();
     STATUS status = OK;
     while(1){
@@ -44,7 +45,7 @@ Node* get_end(List list){
 
 
 
-void insert_trade_reltion(Node* prev_node,Node* next_node){
+void insert_trade_relation(Node* prev_node,Node* next_node){
     prev_node->next = next_node;
     next_node->prev = prev_node;
 }
@@ -57,13 +58,12 @@ STATUS push_back(List* list, char element){
     Node* new_node = make_node(element);
     if(!new_node)
         return MEMORY;
-    list->size++;
     if(!list->head){
         list->head = new_node;
         return OK;
     }
     Node* end_node = get_end(*list);
-    insert_trade_reltion(end_node, new_node);
+    insert_trade_relation(end_node, new_node);
     return OK;
 }
 
@@ -80,8 +80,6 @@ Node* get_node(List list, size_t index){
     }
     return node;
 }
-
-
 
 
 STATUS swap_element(List list, size_t index_elem1, size_t index_elem2){
@@ -115,6 +113,5 @@ void free_list(List* list){
         }
         node = node->next;
     }
-    list->size = 0;
 }
 

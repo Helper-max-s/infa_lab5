@@ -4,8 +4,9 @@
 #include <string.h>
 
 
+
+
 STATUS swaping(List list){
-    size_t list_size = list.size;
     size_t index_elem1 = 0, index_elem2 = 1;
     STATUS status = OK;
     while(status == OK){

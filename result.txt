@@ -1,0 +1,20 @@
+comb quantity desc 1000 10 0.000586
+comb quantity desc 10000 10 0.008209
+comb quantity desc 100000 10 0.059416
+comb quantity desc 1000000 10 0.734795
+comb quantity desc 5000000 10 3.976662
+comb quantity desc 10000000 10 8.903126
+
+insertion quantity desc 1000 10 0.005365
+insertion quantity desc 10000 10 0.291152
+insertion quantity desc 30000 10 2.537699
+insertion quantity desc 60000 10 10.210967
+insertion quantity desc 100000 10 28.797472
+insertion quantity desc 80000 10 18.238217
+
+qsort quantity desc 1000 10 0.000465
+qsort quantity desc 10000 10 0.004721
+qsort quantity desc 100000 10 0.040760
+qsort quantity desc 1000000 10 0.460068
+qsort quantity desc 5000000 10 2.942180
+qsort quantity desc 10000000 10 5.394567

@@ -3,8 +3,6 @@
 #include <stddef.h>
 
 
-
-
 typedef struct Node{
     struct Node* next;
     struct Node* prev;
@@ -15,6 +13,7 @@ typedef struct List{
     Node* head;
     size_t size;
 }List;
+
 
 typedef enum{
     OK,
